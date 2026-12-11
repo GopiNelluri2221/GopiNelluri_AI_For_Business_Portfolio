@@ -7,7 +7,7 @@ Working with California housing data taught me to start with the decision a pred
 **Decision trees.** I used a grid search to choose a tree with a maximum depth of six and up to 17 leaves. It classified 85.95% of 2,000 held-out examples correctly. Visualizing its decision boundaries helped me see where the model made mistakes and explain how it divided the data.<br>
 The later modules changed how I think about inputs. Dimensionality reduction made me consider which information survives compression. Neural networks and natural language processing extended that question to learned representations and text. In a business project, I would start by defining the cost of an error, compare models on the same validation data, and reserve a separate test set for the final estimate.<br>
 ## AI Statement<br>
-I used generative AI to help assemble this portfolio, match the notebooks to the course modules, and draft the reflection and project descriptions. It also helped check the reported scores against saved notebook outputs and distinguish cross-validation results from test results. The scores shown here come from the saved coursework.<br>
+I used generative AI to as supplementary learning resources throughout this course. These tools supported brainstorming, understanding machine learning concepts, exploring Python programming techniques, troubleshooting errors.<br>
 ## Projects completed in this course<br>
 [Project 1 Chapter 1: Machine Learning Review](https://drive.google.com/file/d/1p_QCWCEdzdMaEvvA0u9QhR29iRCNGq5m/view) — California housing data, visualizations and regression models<br>
 [Project 2 Chapter 3: Classification](https://colab.research.google.com/drive/1Eoszu5XvQKlhE2JWWdCWgiFT_RTSxooo) — Handwritten digit recognition with MNIST<br>
